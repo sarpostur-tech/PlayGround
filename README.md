@@ -1,18 +1,26 @@
-# PlayGround
+# The Last Light — Blackwater County
 
-<!-- omgithub:readme:start -->
-## 🚀 Build, play, and remix with OMGithub
+A compact, browser-playable first-person survival horror game prototype. Built with Three.js using procedural geometry and Canvas textures (no asset downloads/build step required).
 
-**Created using [OMGithub.com](https://go.ondev.store/).**
+## Run
 
-[![OMGithub](https://img.shields.io/badge/OMGithub-Open%20project-orange?style=for-the-badge)](https://go.ondev.store/sarpostur-tech/PlayGround)
-[![GitHub](https://img.shields.io/badge/GitHub-Source-181717?logo=github&style=for-the-badge)](https://github.com/sarpostur-tech/PlayGround)
+Serve this folder over HTTP (ES modules require a web server), for example:
 
-- 🎮 [Open the project](https://go.ondev.store/sarpostur-tech/PlayGround).
-- ✨ [Remix this project](https://go.ondev.store/sarpostur-tech/PlayGround?remix=1).
-- 💻 [Explore the source](https://github.com/sarpostur-tech/PlayGround).
-- 🛠️ [Check build runs](https://github.com/sarpostur-tech/PlayGround/actions).
-- 🐛 [Report an issue](https://github.com/sarpostur-tech/PlayGround/issues).
-- 👤 [Explore the creator's projects](https://go.ondev.store/sarpostur-tech).
-- 🌍 [Create with OMGithub](https://go.ondev.store/).
-<!-- omgithub:readme:end -->
+```bash
+python3 -m http.server 3002
+```
+
+Then open `http://localhost:3002` in a modern desktop or mobile browser. The Three.js module is loaded from jsDelivr, and the title-screen backdrop uses Unsplash, so the initial load needs internet access.
+
+## Controls
+
+- **WASD** move, **mouse** look; **Shift** sprint, **Ctrl** crouch
+- **Left click** fire, **F** melee, **R** reload
+- **E** interact with doors, loot, vehicles, pickups, and the safehouse cot
+- **1** water, **2** food, **3** bandage, **4** ammo; **I** inventory/crafting
+- Click the game view to recapture the mouse after closing inventory
+- Touch devices have a virtual movement stick and action buttons
+
+Loot supplies, manage hunger/thirst/stamina, craft bandages, and rest at the safehouse. Gunshots and opened doors draw nearby zombies. The abandoned sedan can be driven while it has fuel. A day-to-night lighting cycle, fog, rain, ambient sound, positional-style zombie cues, and roaming/alert AI run during play.
+
+This is a self-contained indie-scale game build: the world and character animations are procedural rather than photoreal scans or motion-captured assets. It is designed to be playable and extensible, not to claim production-studio asset fidelity.

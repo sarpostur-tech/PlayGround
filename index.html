@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <meta name="theme-color" content="#111611" />
+  <title>The Last Light — Blackwater County</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game"></div>
+  <div class="grain"></div>
+  <div id="menu" class="screen active">
+    <div class="menu-backdrop"></div>
+    <div class="menu-content">
+      <div class="eyebrow"><span class="pulse-dot"></span> BLACKWATER COUNTY · DAY 04</div>
+      <h1>THE LAST<br><em>LIGHT</em></h1>
+      <div class="menu-rule"><span></span></div>
+      <p class="subtitle">THE WORLD WENT QUIET.<br><strong>THE DEAD DIDN'T.</strong></p>
+      <button id="startBtn" class="primary-btn"><span>ENTER THE COUNTY</span><b>↗</b></button>
+      <div class="menu-note">A SURVIVAL EXPERIENCE &nbsp;·&nbsp; NO WAY BACK</div>
+    </div>
+    <div class="menu-footer"><span>01 — 04 — 26</span><span>BLACKWATER, USA</span><span>BUILD 0.9.4</span></div>
+    <div class="menu-side">SURVIVE THE NIGHT <i>///</i> FIND YOUR WAY</div>
+  </div>
+  <div id="hud" class="hidden">
+    <div class="topline"><div class="location"><span class="loc-mark">⌖</span><div><small>BLACKWATER COUNTY</small><strong id="locationName">MAIN STREET</strong></div></div><div class="day-clock"><span id="weatherIcon">☁</span><div><small id="dayLabel">DAY 04</small><strong id="clock">18:42</strong></div></div></div>
+    <div class="objective"><span class="obj-icon">✦</span><span>Find supplies. <b>Stay alive.</b></span></div>
+    <div class="center-ui"><div id="prompt" class="prompt"></div><div class="crosshair"><i></i><b></b><i></i><b></b><i></i></div><div id="hitmarker" class="hitmarker">✕</div></div>
+    <div class="bottom-left">
+      <div class="status-card"><div class="status-head"><span>CONDITION</span><span id="conditionText">STABLE</span></div><div class="meter health"><i>♥</i><div class="bar"><span id="healthBar"></span></div><b id="healthVal">100</b></div><div class="meter"><i>◉</i><div class="bar"><span id="staminaBar"></span></div><b>STM</b></div><div class="meter hunger"><i>⌁</i><div class="bar"><span id="hungerBar"></span></div><b>HNG</b></div><div class="meter thirst"><i>◇</i><div class="bar"><span id="thirstBar"></span></div><b>THR</b></div></div>
+      <div class="quick-slots"><div class="slot active"><small>1</small><span>▰</span></div><div class="slot"><small>2</small><span>◉</span></div><div class="slot"><small>3</small><span>✚</span></div><div class="slot"><small>4</small><span>◇</span></div></div>
+    </div>
+    <div class="bottom-right"><div class="weapon"><div class="weapon-name">SERVICE PISTOL <small>9MM · SEMI</small></div><div class="ammo"><strong id="ammoCount">12</strong><span> / <i id="reserveCount">36</i></span><small>AMMO</small></div></div><div class="noise"><span>NOISE</span><div class="noise-bars"><i></i><i></i><i></i><i></i><i></i></div></div></div>
+    <div class="compass"><span>W</span><span class="compass-center">N <i>▲</i></span><span>E</span></div>
+    <div id="toast" class="toast"></div>
+    <div id="inventory" class="inventory hidden"><div class="inv-head"><div><small>FIELD KIT</small><h2>INVENTORY</h2></div><button id="closeInv">×</button></div><div class="inv-grid" id="invGrid"></div><div class="craft-row"><div><small>FIELD CRAFTING</small><p>Bandage <span>2 cloth + 1 scrap</span></p></div><button id="craftBtn">CRAFT <b>↗</b></button></div><div class="inv-foot">I TO CLOSE <span>SAFEHOUSE RESTORES YOUR STRENGTH</span></div></div>
+    <div id="death" class="death hidden"><small>BLACKWATER COUNTY · DAY 04</small><h2>THE NIGHT<br><em>CLAIMS ALL.</em></h2><p>You survived <b id="survivalTime">00:00</b></p><button id="retryBtn" class="primary-btn">TRY AGAIN <b>↗</b></button></div>
+  </div>
+  <div id="loading" class="loading hidden"><span>ENTERING BLACKWATER</span><i></i></div>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
